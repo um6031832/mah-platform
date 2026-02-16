@@ -1,0 +1,29 @@
+{
+    "app_params": {
+      "server_name": "Math Platform",
+      "port_run": ":8080",
+      "log_info": "logs/info.log",
+      "log_warn": "logs/warn.log",
+      "log_error": "logs/error.log",
+      "log_max_size": 10,
+      "log_max_backups": 3,
+      "log_max_age": 7,
+      "log_compress": true
+    },
+    "postgres": {
+      "host": "localhost",
+      "port": 5432,
+      "user": "postgres",
+      "password": "4815162342",
+      "dbname":"math_platform"
+    },
+    "redis": {
+      "addr": "localhost:6379",
+      "password": "",
+      "db": 0
+     },
+    "jwt": {
+      "secret_key": "super_puper_secret",
+      "expiration_hours": 72
+    }
+  }

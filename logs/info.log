@@ -1,0 +1,8 @@
+{"time":"2026-02-15T19:18:30.1308011+03:00","level":"INFO","msg":"logger initialized","func_name":"main.main"}
+{"time":"2026-02-15T19:18:30.3524006+03:00","level":"INFO","msg":"postgres connected","func_name":"main.main"}
+{"time":"2026-02-15T19:18:30.3606168+03:00","level":"INFO","msg":"redis connected","func_name":"main.main"}
+{"time":"2026-02-15T19:18:30.3606168+03:00","level":"INFO","msg":"application initialized","func_name":"main.main"}
+{"time":"2026-02-15T19:18:30.3849254+03:00","level":"INFO","msg":"starting server","port":":8080","func_name":"runtime.goexit"}
+{"time":"2026-02-15T19:23:45.1037197+03:00","level":"INFO","msg":"shutting down server...","func_name":"runtime.main"}
+{"time":"2026-02-15T19:23:45.1043228+03:00","level":"INFO","msg":"closing connections","func_name":"main.main"}
+{"time":"2026-02-15T19:23:45.1048309+03:00","level":"INFO","msg":"server stopped gracefully","func_name":"runtime.main"}
